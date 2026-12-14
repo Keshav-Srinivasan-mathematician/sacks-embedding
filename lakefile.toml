@@ -1,0 +1,13 @@
+name = "sacks"
+defaultTargets = ["Sacks"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "83a5988a25fdd78621774a57af7e1f5c55f24289"
+
+[[lean_lib]]
+name = "Flypitch4"
+
+[[lean_lib]]
+name = "Sacks"
